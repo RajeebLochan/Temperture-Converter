@@ -1,18 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Temperature Converter</title>
-  <link rel="stylesheet" type="text/css" href="styles.css">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+  </head>
   <body>
     <div class="container">
       <h1>Temperature Converter</h1>
       <label for="celsius">Celsius:</label>
       <input type="number" id="celsius" placeholder="Enter Celsius temperature">
-      <button onclick="convertToCelsius()">Convert to Fahrenheit</button>
+      <button type="button" onclick="convertCelsiusToFahrenheit()">Convert to Fahrenheit</button>
       <label for="fahrenheit">Fahrenheit:</label>
       <input type="number" id="fahrenheit" placeholder="Enter Fahrenheit temperature">
-      <button onclick="convertToFahrenheit()">Convert to Celsius</button>
+      <button type="button" onclick="convertFahrenheitToCelsius()">Convert to Celsius</button>
+      <p id="message" class="message" role="alert"></p>
     </div>
     <script src="script.js"></script>
   </body>
+</html>
